@@ -1,0 +1,27 @@
+# Rhino Kreatif Kit: onaylı skill kaynakları
+#
+# Her satırda | ile ayrılmış 6 alan var:
+#   repo | onaylı commit | kaynak yol | hedef ad | hariç tutulanlar | lisans
+#
+#   kaynak yol "/*" ile biterse, o klasörün altındaki her alt klasör ayrı bir skill olarak kurulur.
+#     Bu durumda hedef ad "*" olur.
+#   hariç tutulanlar virgülle ayrılır. Kurulmayacak dosya ve klasörlerdir.
+#     "@" ile başlarsa tersine çalışır: SADECE listelenenler kopyalanır.
+#
+# Bu dosyayı elle değiştirme. Güncellemek için guncelle.sh betiğini kullan.
+# Son onay tarihi: 2026-11-29
+
+JuliusBrussee/caveman|e74a11ccdb38b98d15c9f9545787c907dd15f0ab|skills/caveman|caveman||Apache-2.0
+JuliusBrussee/caveman|e74a11ccdb38b98d15c9f9545787c907dd15f0ab|skills/ultracave|ultracave||Apache-2.0
+forrestchang/andrej-karpathy-skills|2c606141936f1eeef17fa3043a72095b4765b9c2|skills/karpathy-guidelines|karpathy-guidelines||MIT
+blader/humanizer|a32f24407364c74c812b43c15926d638bee1e072|.|humanizer|@SKILL.md,LICENSE|MIT
+nextlevelbuilder/ui-ux-pro-max-skill|968fb3156775cd86f2b2be8652fa25971b9ecacd|.claude/skills/*|*|tests,__pycache__|MIT
+coreyhaines31/marketingskills|2bf95edb4ebd37198ab7fd18b99ba95c2145ec64|skills/*|*|evals|MIT
+vercel-labs/skills|e7fd0e9e52f029fe87729d8185cb8caf7049f678|skills/find-skills|find-skills||MIT
+anthropics/skills|e4bb5d960d87126ff3b3a8af1a104b7db67560ba|skills/canvas-design|canvas-design||Apache-2.0
+heygen-com/hyperframes|556d44929e964f04f7e38a96f3d09832e6a4f5e2|skills/*|*|*.test.mjs|Apache-2.0
+bradautomates/claude-video|03ceb42f7fa2c4439aca01752118044baabffb8f|skills/watch|watch||MIT
+mvanhorn/last30days-skill|2107c767942af0e3b15c387f6ef3509179c5e91d|skills/last30days|last30days||MIT
+ComposioHQ/awesome-claude-skills|be2a406907dbc61b73e6827ded415c96139d13a2|file-organizer|file-organizer||Apache-2.0
+wheresryan22/anatomy|1482e8469b0a9e0d8cc18ea2740a01423d29ae80|.|anatomy|@SKILL.md,LICENSE,agents,kit,references,scripts,examples|MIT
+mattpocock/skills|255351f0a1d3a3a1b6fcf87200c1110f5e8c5777|skills/productivity/teach|teach||MIT

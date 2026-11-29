@@ -1,0 +1,169 @@
+# Rhino Kreatif Kit
+
+Claude'a video, görsel, sunum, web, kampanya ve araştırma işlerini yaptıran araç paketi. Kurduktan sonra Claude'a **iyi bir brief vermen yeterli**. Hangi aracı kullanacağına Claude kendisi karar verir. Para harcayacağı, dışarıya bir şey göndereceği ya da hukuki risk gördüğü durumlarda önce sana sorar.
+
+---
+
+## İçinde ne var?
+
+| Alan | Neler yapabilir | Araçlar |
+|---|---|---|
+| 🎬 **Video** | Ham çekimden kurgu, reels/shorts, otomatik Türkçe altyazı, animasyonlu video, referans video analizi | video-kurgu, Hyperframes (9 skill), Watch, ffmpeg, whisper.cpp, yt-dlp, Remotion, GSAP |
+| 🎨 **Tasarım** | Site ve arayüz tasarımı, banner, poster, logo ve kimlik, etkileşimli teknik çizim | UI UX Pro Max (7 skill), Canvas Design, Anatomy |
+| ✍️ **Metin ve pazarlama** | Kampanya, slogan, caption, reklam metni, e-posta, lansman, PR, fiyatlandırma, pazarlama psikolojisi | 53 pazarlama skill'i, Humanizer |
+| 🔍 **Araştırma ve SEO** | Rakip analizi, son 30 günün gündemi, SEO ve AI arama denetimi, analitik, A/B test | Last30Days, seo-audit, ai-seo, competitor-profiling… |
+| 📄 **Ofis** | Teklif ve tabloyu PDF'e çevirme, sunum önizlemesi, PDF küçültme, görselden Türkçe yazı okuma | LibreOffice, Ghostscript, Poppler, Tesseract |
+| 🧠 **Çalışma** | Konu öğrenme, kısa cevap modu, kod kuralları, klasör düzeni | Teach, Caveman, Karpathy kuralları, File Organizer |
+| 🧭 **Yönlendirici** | Brief'i okur, doğru aracı seçer, kritik durumda sorar, teslimden önce kontrol eder | rhino-kreatif |
+
+Toplam **81 skill** ve **9 program**. Rhino'nun kendi skill'leri (metin-yazimi, marka-dili, sunum-yayin, video-kurgu, teklif, excel-tablo) ve RhinoAI zaten şirket hesabından geliyor. Kit onlarla birlikte çalışır ve müşteri işinde **önce onları kullanır**.
+
+---
+
+## Gereksinimler
+
+- Mac (Apple Silicon önerilir)
+- Claude masaüstü uygulaması, Rhino hesabıyla giriş yapılmış
+- Yaklaşık **5 GB** boş alan
+- Bir kerelik **Mac şifresi**. Sadece Homebrew kurulurken gerekiyor.
+
+---
+
+## Kurulum (yaklaşık 20-30 dakika, çoğu indirme beklemesi)
+
+### 1. Homebrew'u kur (bilgisayarında yoksa)
+
+Homebrew, Mac için bir program yükleyicisi. Var mı diye bakmak için Terminal'i aç (⌘ + boşluk, "Terminal" yaz) ve şunu çalıştır:
+
+```bash
+brew --version
+```
+
+"command not found" diyorsa Homebrew'u kur:
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+- Şifre isterse Mac giriş şifreni yaz. Yazarken ekranda hiçbir şey görünmez, bu normal.
+- Kurulum bitince en altta **"Next steps"** bölümü çıkar. Oradaki 2-3 komutu sırayla çalıştır. **Bu adımı atlarsan `brew` bulunamaz.**
+- Şirket bilgisayarında Homebrew'a izin yoksa BT'ye sor.
+
+### 2. Kiti bilgisayarına al
+
+Kit sorumlusunun paylaştığı yöntemle kit klasörünü al: Git deposu ya da zip dosyası. Klasörü kalıcı bir yere koy, örneğin ana klasörüne (`~/rhino-kreatif-kit`).
+
+### 3. Kurulum betiğini çalıştır
+
+```bash
+cd ~/rhino-kreatif-kit && ./kur.sh
+```
+
+Betik şunları yapar:
+- Programları kurar.
+- Whisper'ın Türkçe modelini indirir (~1,6 GB).
+- 81 skill'i onaylı sürümleriyle kurar.
+- Gizlilik ayarlarını yapar: Homebrew istatistiklerini ve HyperFrames bildirimlerini kapatır.
+- En sonunda her şeyi kontrol edip ✓ ya da ! ile listeler.
+
+Aynı adlı bir skill'in zaten varsa silinmez, `~/.claude/skills-yedek/` klasörüne yedeklenir.
+
+### 4. Claude'da yeni bir oturum aç
+
+Skill'ler oturum açılırken yüklenir. Kurulumdan sonra **yeni bir oturum** aç.
+
+---
+
+## Kullanım: iyi bir brief nasıl verilir?
+
+Bilmen gereken tek bir şablon var. Ne kadarını yazarsan o kadar az soru gelir:
+
+```
+[İş]: ne istiyorsun (reels, afiş, sunum, caption…)
+[Müşteri/marka + proje kodu]: kimin için (R1356 gibi)
+[Kanal/format]: nerede yayınlanacak (Instagram reels, LinkedIn, web…)
+[Amaç ve kitle]: ne için, kime
+[Ton/referans]: nasıl hissettirsin, örnek bir link ya da dosya
+[Malzeme]: varsa dosyalar (video, logo, metin)
+[Teslim]: ne zaman, kaç alternatif
+```
+
+**Örnekler:**
+
+> R1356 için işe alım reels'i yap. Ham röportaj çekimleri ~/Desktop/cekimler klasöründe. Instagram'da yayınlanacak, 30 saniye, genç mühendis adayları hedef. Enerjik ama kurumsal. Türkçe altyazı olsun.
+
+> Borusan Burada için LinkedIn'de yeni ofis açılışı duyurusu yaz. Proje R1402. 3 alternatif istiyorum, biri kısa olsun.
+
+> Bu landing page'i incele ve dönüşümü artırmak için öneriler ver: https://… Önce SEO, sonra metin.
+
+> "Yapay zeka destekli işe alım" konusunda son 30 günde Reddit, X ve YouTube'da neler konuşulmuş? Bizim ajans için içerik fikri çıkar.
+
+> Bir API isteğinin sunucuya nasıl gittiğini anlatan etkileşimli bir çizim yap. Müşteri sunumunda kullanacağım.
+
+### Claude ne zaman sana sorar?
+
+Teknik seçimleri, yani hangi araç, hangi format ve hangi ayar, Claude kendisi yapar. Şu durumlarda **mutlaka önce sorar**:
+
+- 💳 **Kredi ya da para harcayacaksa.** Örneğin AI ile görsel ya da video üretimi. Proje kodu ve tahmini krediyi söyler.
+- ☁️ **Müşteri materyalini dış bir servise gönderecekse.** Varsayılan her zaman bilgisayarda çalışan araçlardır.
+- 📤 **Dışarıya bir şey gönderecek ya da yayınlayacaksa.** E-posta, Teams, paylaşım linki.
+- 🔐 **Hesap, şifre, çerez ya da anahtar gerekiyorsa.** Şifreleri hiçbir zaman Claude girmez, sen girersin.
+- 🗑️ **Bir şey silecek ya da üzerine yazacaksa.**
+- ⚖️ **Hukuki risk gördüyse.** Gerçek kişiye benzeyen AI insan, lisansı belirsiz müzik, AI etiketi zorunluluğu, rakibi kötüleme.
+- 🧭 **Brief marka kitiyle ya da müşterinin önceki isteğiyle çelişiyorsa.**
+
+---
+
+## Güncel tutma
+
+**Ekip üyeleri:** Kit sorumlusu "yeni sürüm var" dediğinde şunu çalıştır:
+
+```bash
+cd ~/rhino-kreatif-kit && git pull && ./kur.sh
+```
+
+Programları da ayda bir güncelle. `brew upgrade` yerine bunu kullan, çünkü `brew upgrade` ffmpeg bağlantısını koparabiliyor. `kur.sh` hem günceller hem bağlantıyı düzeltir:
+
+```bash
+cd ~/rhino-kreatif-kit && brew update && ./kur.sh
+```
+
+**Kit sorumlusu:** Ayda bir kaynakları kontrol et:
+
+```bash
+./guncelle.sh
+```
+
+- Betik her skill kaynağında yeni sürüm olup olmadığına bakar.
+- Değişen dosyaları ve **dikkat edilmesi gereken yeni satırları** gösterir: yeni bir internet adresi, kurulum komutu, anahtar ya da çerez kullanımı.
+- Okuyup uygun bulduğun reponun yeni sürümünü onayla: `./guncelle.sh --onayla <repo>`.
+- Ardından değişikliği commit edip ekibe duyur.
+
+Skill'ler hiçbir zaman kendiliğinden güncellenmez. Her yeni sürüm önce bir kişinin kontrolünden geçer. Bu bilinçli bir tercih: bazı skill'ler internete bağlanıyor ya da kod çalıştırıyor.
+
+---
+
+## Sorun giderme
+
+| Sorun | Çözüm |
+|---|---|
+| `brew: command not found` | Homebrew kurulumundaki "Next steps" komutlarını çalıştır ya da Terminal'i kapatıp aç |
+| Claude skill'i görmüyor | Yeni bir oturum aç. Hâlâ yoksa `./kur.sh --skill` |
+| `ffmpeg` bulunamıyor ya da altyazı gömülmüyor | `brew link --force --overwrite ffmpeg-full` ya da `./kur.sh` betiğini tekrar çalıştır. Düz `ffmpeg` kuruluysa önce `brew uninstall ffmpeg` |
+| Terminal panelinde şifre ya da anahtar yapıştırılamıyor | Mac'in kendi Terminal uygulamasını kullan |
+| HyperFrames bildirim izni istiyor | Reddet. Kapatmak için: `node ~/.claude/skills/hyperframes/scripts/plugin-cli.mjs telemetry disable` |
+| RhinoAI araçları çalışmıyor | Claude ayarlarında Rhino connector'ının bağlı olduğunu kontrol et |
+
+---
+
+## Kaldırma
+
+```bash
+cd ~/rhino-kreatif-kit && ./kaldir.sh
+```
+
+Sadece kitin kurduğu skill'leri siler. Senin kendi skill'lerine ve programlara dokunmaz. Programları da kaldırmak istersen betik nasıl yapılacağını gösterir.
+
+---
+
+Skill kaynakları ve lisansları için `LISANSLAR.md` dosyasına bak.
