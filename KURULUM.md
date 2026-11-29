@@ -11,12 +11,13 @@ Claude'a video, görsel, sunum, web, kampanya ve araştırma işlerini yaptıran
 | 🎬 **Video** | Ham çekimden kurgu, reels/shorts, otomatik Türkçe altyazı, animasyonlu video, referans video analizi | video-kurgu, Hyperframes (9 skill), Watch, ffmpeg, whisper.cpp, yt-dlp, Remotion, GSAP |
 | 🎨 **Tasarım** | Site ve arayüz tasarımı, banner, poster, logo ve kimlik, etkileşimli teknik çizim | UI UX Pro Max (7 skill), Canvas Design, Anatomy |
 | ✍️ **Metin ve pazarlama** | Kampanya, slogan, caption, reklam metni, e-posta, lansman, PR, fiyatlandırma, pazarlama psikolojisi | 53 pazarlama skill'i, Humanizer |
+| 🎤 **Sunum** | Sunumun hikâyesini kurmak, müşteriye ve yöneticiye sunuma hazırlık, prova, soru-cevap, sahne heyecanı | presentation-design, public-speaking, executive-communication, sunum-yayin |
 | 🔍 **Araştırma ve SEO** | Rakip analizi, son 30 günün gündemi, SEO ve AI arama denetimi, analitik, A/B test | Last30Days, seo-audit, ai-seo, competitor-profiling… |
 | 📄 **Ofis** | Teklif ve tabloyu PDF'e çevirme, sunum önizlemesi, PDF küçültme, görselden Türkçe yazı okuma | LibreOffice, Ghostscript, Poppler, Tesseract |
 | 🧠 **Çalışma** | Konu öğrenme, kısa cevap modu, kod kuralları, klasör düzeni | Teach, Caveman, Karpathy kuralları, File Organizer |
 | 🧭 **Yönlendirici** | Brief'i okur, doğru aracı seçer, kritik durumda sorar, teslimden önce kontrol eder | rhino-kreatif |
 
-Toplam **81 skill** ve **9 program**. Rhino'nun kendi skill'leri (metin-yazimi, marka-dili, sunum-yayin, video-kurgu, teklif, excel-tablo) ve RhinoAI zaten şirket hesabından geliyor. Kit onlarla birlikte çalışır ve müşteri işinde **önce onları kullanır**.
+Toplam **84 skill** ve **9 program**. Rhino'nun kendi skill'leri (metin-yazimi, marka-dili, sunum-yayin, video-kurgu, teklif, excel-tablo) ve RhinoAI zaten şirket hesabından geliyor. Kit onlarla birlikte çalışır ve müşteri işinde **önce onları kullanır**.
 
 ---
 
@@ -72,7 +73,7 @@ cd ~/rhino-kreatif-kit && ./kur.sh
 Betik şunları yapar:
 - Programları kurar.
 - Whisper'ın Türkçe modelini indirir (~1,6 GB).
-- 81 skill'i onaylı sürümleriyle kurar.
+- 84 skill'i onaylı sürümleriyle kurar.
 - Gizlilik ayarlarını yapar: Homebrew istatistiklerini ve HyperFrames bildirimlerini kapatır.
 - En sonunda her şeyi kontrol edip ✓ ya da ! ile listeler.
 

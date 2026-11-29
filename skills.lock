@@ -25,3 +25,8 @@ mvanhorn/last30days-skill|2107c767942af0e3b15c387f6ef3509179c5e91d|skills/last30
 ComposioHQ/awesome-claude-skills|be2a406907dbc61b73e6827ded415c96139d13a2|file-organizer|file-organizer||Apache-2.0
 wheresryan22/anatomy|1482e8469b0a9e0d8cc18ea2740a01423d29ae80|.|anatomy|@SKILL.md,LICENSE,agents,kit,references,scripts,examples|MIT
 mattpocock/skills|255351f0a1d3a3a1b6fcf87200c1110f5e8c5777|skills/productivity/teach|teach||MIT
+
+# Sunum: kurgu, anlatım ve prova, yönetici ve müşteri sunumu (2026-11-29'da eklendi)
+mkurman/zorai|cf2ffc6680a1557857d87a24d3e5f358994381cc|skills/nontechnical/absolutelyskilled/presentation-design|presentation-design|evals.json|MIT
+refoundai/lenny-skills|13598cc54e09399bc1bc1398b0fca284110efb2f|skills/public-speaking|public-speaking||MIT
+refoundai/lenny-skills|13598cc54e09399bc1bc1398b0fca284110efb2f|skills/executive-communication|executive-communication||MIT

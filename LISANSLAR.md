@@ -17,6 +17,8 @@ Bu kit üçüncü taraf skill'leri **kopyalayıp dağıtmıyor**. Her birini `sk
 | file-organizer | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Apache-2.0 | |
 | anatomy | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | MIT | Galeride yayın sadece açık onayla |
 | teach | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | |
+| presentation-design | [mkurman/zorai](https://github.com/mkurman/zorai) (aslı AbsolutelySkilled) | MIT | "Yardımcı skill kur" önerisi yönlendiricinin onay kuralına tabidir |
+| public-speaking, executive-communication | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills) | MIT | Lenny's Podcast konuklarının önerilerinden derlenmiştir |
 | rhino-kreatif | bu kit | Rhino Runner iç kullanım | |
 
 Programlar (ffmpeg, whisper.cpp, yt-dlp, LibreOffice vb.) Homebrew üzerinden, kendi lisanslarıyla kurulur.

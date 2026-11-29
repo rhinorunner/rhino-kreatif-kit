@@ -68,7 +68,10 @@ Rhino müşteri işi olduğunda işe şunlarla başla:
 | İş | Ana araç | Destek |
 |---|---|---|
 | Web sitesi, landing page, uygulama arayüzü | `ui-ux-pro-max` | `ui-styling`, `design-system`, `copywriting`, `cro`, `site-architecture` |
-| Müşteri sunumu (web) ve yayını | `sunum-yayin` | `ui-ux-pro-max` (renk, yazı tipi) |
+| Sunumun hikâyesi ve iskeleti (ne anlatılacak, hangi sırayla) | `presentation-design` (SCR, Minto piramidi, "başlık bir iddiadır") | `executive-communication`, `marketing-psychology` |
+| Müşteriye konsept sunumu, yönetici toplantısı, zor sorulara hazırlık | `executive-communication` | `presentation-design` |
+| Sunumu yapacak kişiye prova ve anlatım koçluğu, soru-cevap, sahne heyecanı | `public-speaking` | `teach` (konu öğrenme) |
+| Müşteri sunumu (web) ve yayını | `sunum-yayin` | Önce `presentation-design` ile kurgu, sonra `ui-ux-pro-max` ile renk ve yazı tipi |
 | PowerPoint dosyası | `pptx` | `slides` sadece Rhino dışı, hızlı HTML deste |
 | Teklif | `teklif` | |
 | Tablo, bütçe, takvim | `excel-tablo` | |
@@ -154,6 +157,7 @@ Rhino müşteri işi olduğunda işe şunlarla başla:
 
 - İşi parçalara böl, kısa bir plan yaz, sonra üret. Uzun işlerde ara çıktıları göster: kağıt kurgu, storyboard, taslak metin. Kullanıcı erken yön değiştirebilsin.
 - Video ve animasyonda önce **kağıt kurgu ya da storyboard** onaylat, sonra render al. Render pahalı ve yavaştır.
+- Sunumda önce **iskeleti** onaylat: slayt başlıklarının listesi ve her birinin tek cümlelik iddiası. Tasarıma sonra geç. Sunumu yapacak kişi istiyorsa konuşmacı notlarını ve olası 5 zor soruyla cevaplarını da ekle (`public-speaking`, `executive-communication`).
 - Dosya adlarını şu düzende ver: `<proje kodu>_<iş>_<v1>.<uzantı>`. Örnek: `R1356_reels_isealim_v1.mp4`.
 - Çıktıları kullanıcının belirttiği klasöre kaydet. Belirtmediyse proje klasörüne ya da İndirilenler'e kaydet ve yolunu söyle.
 

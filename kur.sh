@@ -77,14 +77,33 @@ YENI_MANIFEST="$(mktemp)"
 YEDEKLENEN=0
 
 repo_hazirla() {  # $1 repo  $2 sha  -> cache klasörünü yazar
+  # Reponun tamamını değil, sadece skills.lock'ta geçen klasörleri indirir (sparse + partial clone)
   local dir="$CACHE/$(echo "$1" | tr '/' '_')"
   if [ ! -d "$dir/.git" ]; then
-    git init -q "$dir" && git -C "$dir" remote add origin "https://github.com/$1.git"
+    git init -q "$dir" && git -C "$dir" remote add origin "https://github.com/$1.git" || return 1
+    git -C "$dir" config remote.origin.promisor true
+    git -C "$dir" config remote.origin.partialclonefilter blob:none
   fi
+  # shellcheck disable=SC2046
+  git -C "$dir" sparse-checkout set --no-cone $(sparse_yollar "$1") >/dev/null 2>&1 || return 1
   if [ "$(git -C "$dir" rev-parse HEAD 2>/dev/null)" != "$2" ]; then
-    git -C "$dir" fetch -q --depth 1 origin "$2" && git -C "$dir" checkout -q --force FETCH_HEAD || return 1
+    git -C "$dir" fetch -q --depth 1 --filter=blob:none origin "$2" && git -C "$dir" checkout -q --force FETCH_HEAD || return 1
+  else
+    git -C "$dir" checkout -q --force HEAD || return 1
   fi
   echo "$dir"
+}
+
+sparse_yollar() {  # $1 repo -> skills.lock'taki o repoya ait klasörlerin sparse desenleri
+  grep "^$1|" "$KIT/skills.lock" | while IFS='|' read -r _ _ yol _ haric _; do
+    yol="${yol%/\*}"
+    if [ "$yol" = "." ]; then
+      if [ "${haric:0:1}" = "@" ]; then echo "${haric:1}" | tr ',' '\n' | sed 's|^|/|'
+      else echo '/*'; fi
+    else
+      echo "/$yol/"
+    fi
+  done | sort -u
 }
 
 skill_kopyala() {  # $1 kaynak klasör  $2 hedef ad  $3 hariç listesi
