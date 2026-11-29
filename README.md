@@ -5,7 +5,7 @@ Claude'a video, görsel, sunum, web, kampanya ve araştırma işlerini brief'le 
 **Kurulum ve kullanım:** [KURULUM.md](KURULUM.md)
 
 ```bash
-git clone <bu depo> ~/rhino-kreatif-kit && cd ~/rhino-kreatif-kit && ./kur.sh
+gh repo clone rhinorunner/rhino-kreatif-kit ~/rhino-kreatif-kit && cd ~/rhino-kreatif-kit && ./kur.sh
 ```
 
 | Dosya | İçerik |

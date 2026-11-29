@@ -51,7 +51,29 @@ brew --version
 
 ### 2. Kiti bilgisayarına al
 
-Kit sorumlusunun paylaştığı yöntemle kit klasörünü al: Git deposu ya da zip dosyası. Klasörü kalıcı bir yere koy, örneğin ana klasörüne (`~/rhino-kreatif-kit`).
+Kit gizli bir GitHub deposunda duruyor: **github.com/rhinorunner/rhino-kreatif-kit**
+
+Erişim için kit sorumlusuna **GitHub kullanıcı adını** ver, seni depoya eklesin. GitHub hesabın yoksa [github.com/signup](https://github.com/signup) adresinden ücretsiz açabilirsin. Davet e-postası gelince kabul et.
+
+Sonra iki yoldan birini seç:
+
+**a) Önerilen: güncellemeler tek komutla gelir**
+
+```bash
+brew install gh
+```
+
+```bash
+gh auth login --web --git-protocol https
+```
+
+Terminal bir kod gösterir. Tarayıcıda github.com/login/device adresine bu kodu gir ve "Authorize" de.
+
+```bash
+gh repo clone rhinorunner/rhino-kreatif-kit ~/rhino-kreatif-kit
+```
+
+**b) Komut kullanmadan:** Depo sayfasında yeşil **Code → Download ZIP** butonuna bas. İnen klasörü ana klasörüne taşı ve adını `rhino-kreatif-kit` yap. Bu yolda her güncellemede zip'i yeniden indirmen gerekir.
 
 ### 3. Kurulum betiğini çalıştır
 
@@ -116,7 +138,7 @@ Teknik seçimleri, yani hangi araç, hangi format ve hangi ayar, Claude kendisi 
 
 ## Güncel tutma
 
-**Ekip üyeleri:** Kit sorumlusu "yeni sürüm var" dediğinde şunu çalıştır:
+**Ekip üyeleri:** Kit sorumlusu "yeni sürüm var" dediğinde şunu çalıştır. Zip ile kurduysan zip'i yeniden indir ve sadece `./kur.sh` çalıştır:
 
 ```bash
 cd ~/rhino-kreatif-kit && git pull && ./kur.sh
