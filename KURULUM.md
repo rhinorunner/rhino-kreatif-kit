@@ -51,29 +51,17 @@ brew --version
 
 ### 2. Kiti bilgisayarına al
 
-Kit gizli bir GitHub deposunda duruyor: **github.com/rhinorunner/rhino-kreatif-kit**
+Kit herkese açık bir GitHub deposunda duruyor: **[github.com/rhinorunner/rhino-kreatif-kit](https://github.com/rhinorunner/rhino-kreatif-kit)**. GitHub hesabı gerekmiyor.
 
-Erişim için kit sorumlusuna **GitHub kullanıcı adını** ver, seni depoya eklesin. GitHub hesabın yoksa [github.com/signup](https://github.com/signup) adresinden ücretsiz açabilirsin. Davet e-postası gelince kabul et.
-
-Sonra iki yoldan birini seç:
-
-**a) Önerilen: güncellemeler tek komutla gelir**
+Terminal'e şunu yapıştır:
 
 ```bash
-brew install gh
+git clone https://github.com/rhinorunner/rhino-kreatif-kit.git ~/rhino-kreatif-kit
 ```
 
-```bash
-gh auth login --web --git-protocol https
-```
+"git" için bir kurulum penceresi açılırsa (Xcode Command Line Tools) **Yükle** de, bitince komutu tekrar çalıştır.
 
-Terminal bir kod gösterir. Tarayıcıda github.com/login/device adresine bu kodu gir ve "Authorize" de.
-
-```bash
-gh repo clone rhinorunner/rhino-kreatif-kit ~/rhino-kreatif-kit
-```
-
-**b) Komut kullanmadan:** Depo sayfasında yeşil **Code → Download ZIP** butonuna bas. İnen klasörü ana klasörüne taşı ve adını `rhino-kreatif-kit` yap. Bu yolda her güncellemede zip'i yeniden indirmen gerekir.
+*Komut kullanmak istemezsen:* Depo sayfasında yeşil **Code → Download ZIP** butonuna bas. İnen klasörü ana klasörüne taşı ve adını `rhino-kreatif-kit` yap. Bu yolda her güncellemede zip'i yeniden indirmen gerekir.
 
 ### 3. Kurulum betiğini çalıştır
 
