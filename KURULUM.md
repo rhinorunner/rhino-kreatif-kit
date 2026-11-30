@@ -32,6 +32,19 @@ Araçlar iki ayrı yerden geliyor. İkisine de ihtiyacın var:
 
 Rhino'nun araçları müşteri verisine ve kredili servislere dokunduğu için herkese açık bu depoda değil, giriş gerektiren claude.ai hesabında duruyor. Kit onlarla birlikte çalışır ve müşteri işinde **önce onları kullanır**.
 
+### Kurulum gerektirmeyenler
+
+Bunlar için hiçbir şey yapman gerekmiyor:
+
+| İsim | Ne işe yarar | Nasıl kullanılır |
+|---|---|---|
+| **Remotion** | React koduyla, veriden ya da şablondan çok sayıda video | Brief gerektirince Claude `npx` ile o an çağırır |
+| **GSAP** | Animasyon kütüphanesi | HyperFrames videolarının altında zaten çalışıyor |
+| **Skill Creator** ve Anthropic skill'leri (`docx`, `xlsx`, `pptx`, `pdf`, `deep-research`) | Kendi skill'ini yazdırma, Office dosyaları, PDF, kaynaklı araştırma | Her Claude hesabında hazır. Örneğin "şunu yapan bir skill yap" de |
+| [roadmap.sh](https://roadmap.sh/ai-engineer) | AI Engineer, Prompt Engineering, AI Agents öğrenme haritaları | Tarayıcıda aç ya da Claude'a "roadmap.sh'taki prompt engineering haritasına göre anlat" de |
+| [System Prompts](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | Diğer yapay zeka araçlarının talimat örnekleri | İyi prompt örneği görmek için göz at |
+| [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) | 1000'den fazla skill'in listesi | Göz at. Beğendiğin bir skill'i kendin kurma, kit sorumlusuna öner. İncelenip kite eklenir, böylece herkese gelir |
+
 ---
 
 ## Gereksinimler
