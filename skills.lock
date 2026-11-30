@@ -9,7 +9,7 @@
 #     "@" ile başlarsa tersine çalışır: SADECE listelenenler kopyalanır.
 #
 # Bu dosyayı elle değiştirme. Güncellemek için guncelle.sh betiğini kullan.
-# Son onay tarihi: 2026-11-29
+# Son onay tarihi: 2026-11-30
 
 JuliusBrussee/caveman|e74a11ccdb38b98d15c9f9545787c907dd15f0ab|skills/caveman|caveman||Apache-2.0
 JuliusBrussee/caveman|e74a11ccdb38b98d15c9f9545787c907dd15f0ab|skills/ultracave|ultracave||Apache-2.0
@@ -30,3 +30,10 @@ mattpocock/skills|255351f0a1d3a3a1b6fcf87200c1110f5e8c5777|skills/productivity/t
 mkurman/zorai|cf2ffc6680a1557857d87a24d3e5f358994381cc|skills/nontechnical/absolutelyskilled/presentation-design|presentation-design|evals.json|MIT
 refoundai/lenny-skills|13598cc54e09399bc1bc1398b0fca284110efb2f|skills/public-speaking|public-speaking||MIT
 refoundai/lenny-skills|13598cc54e09399bc1bc1398b0fca284110efb2f|skills/executive-communication|executive-communication||MIT
+
+# Web, hareket ve video senaryosu (2026-11-30'da find-skills ile bulunup eklendi)
+anthropics/skills|e4bb5d960d87126ff3b3a8af1a104b7db67560ba|skills/frontend-design|frontend-design||Apache-2.0
+vercel-labs/agent-skills|5a37a6329fbad3666c3207392a6a7c0110e92efb|skills/web-design-guidelines|web-design-guidelines||MIT
+LottieFiles/motion-design-skill|d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb|skills/motion-design|motion-design|reference/export-and-render.md|MIT
+social-media-skills/skills|f28cef2b7067ec64e79c9d85421c022c06659e03|skills/short-form-video-script|short-form-video-script|evals|MIT
+social-media-skills/skills|f28cef2b7067ec64e79c9d85421c022c06659e03|skills/scripting-and-storyboarding|scripting-and-storyboarding|evals|MIT

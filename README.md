@@ -1,6 +1,6 @@
 # Rhino Kreatif Kit
 
-Claude'a video, görsel, sunum, web, kampanya ve araştırma işlerini brief'le yaptırmak için Rhino Runner ekibinin araç paketi: 84 skill, 9 program ve brief'e göre doğru aracı seçen bir yönlendirici.
+Claude'a video, görsel, sunum, web, kampanya ve araştırma işlerini brief'le yaptırmak için Rhino Runner ekibinin araç paketi: 89 skill, 9 program ve brief'e göre doğru aracı seçen bir yönlendirici.
 
 **Kurulum ve kullanım:** [KURULUM.md](KURULUM.md)
 

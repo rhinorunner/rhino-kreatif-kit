@@ -35,8 +35,10 @@ Rhino müşteri işi olduğunda işe şunlarla başla:
 ### Video
 | İş | Ana araç | Destek |
 |---|---|---|
+| Reels, TikTok, Shorts senaryosu (kanca, ekran yazısı, döngü) | `short-form-video-script` | `metin-yazimi` / `marka-dili` ile marka dili, `humanizer` |
+| Çekim öncesi plan: AV senaryo, storyboard, çekim listesi | `scripting-and-storyboarding` | Storyboard karesi gerekiyorsa RhinoAI `gorsel_uret`, **kredi: onayla** |
 | Ham çekimden kurgu (röportaj, etkinlik, testimonial) | `video-kurgu` (ffmpeg-full + whisper.cpp) | `humanizer` (altyazı metni) |
-| Animasyonlu video, motion graphics, kinetik yazı, explainer, ürün tanıtımı | `hyperframes` | `hyperframes-registry` (450 hazır parça), `hyperframes-cli`. Her animasyonun altında GSAP var. |
+| Animasyonlu video, motion graphics, kinetik yazı, explainer, ürün tanıtımı | `hyperframes` | `hyperframes-registry` (450 hazır parça), `hyperframes-cli`, zamanlama ve koreografi için `motion-design`. Her animasyonun altında GSAP var. |
 | Veriden ya da şablondan çok sayıda video | Remotion (`npx create-video@latest`, remotion skill'leri) | `hyperframes` daha kolaysa onu tercih et |
 | Var olan bir videonun stilini yeni konuya uygulamak | `style-sampling`, `reverse-any-video` | `watch` |
 | Referans video analizi (neden tuttu, tempo, geçişler) | `watch`, **yerel motorla** | `video-kurgu`'nun kare inceleme yöntemi |
@@ -67,7 +69,8 @@ Rhino müşteri işi olduğunda işe şunlarla başla:
 ### Web, arayüz, sunum
 | İş | Ana araç | Destek |
 |---|---|---|
-| Web sitesi, landing page, uygulama arayüzü | `ui-ux-pro-max` | `ui-styling`, `design-system`, `copywriting`, `cro`, `site-architecture` |
+| Web sitesi, landing page, uygulama arayüzü | `ui-ux-pro-max` (palet, yazı tipi, düzen verisi) + `frontend-design` (kalıp dışı, markaya özgü görsel yön) | `ui-styling`, `design-system`, `copywriting`, `cro`, `site-architecture` |
+| Arayüz teslimden önce denetim (erişilebilirlik, form, odak, metin) | `web-design-guidelines` | Bulguları `dosya:satır` listesi olarak ver, düzeltmeden önce göster |
 | Sunumun hikâyesi ve iskeleti (ne anlatılacak, hangi sırayla) | `presentation-design` (SCR, Minto piramidi, "başlık bir iddiadır") | `executive-communication`, `marketing-psychology` |
 | Müşteriye konsept sunumu, yönetici toplantısı, zor sorulara hazırlık | `executive-communication` | `presentation-design` |
 | Sunumu yapacak kişiye prova ve anlatım koçluğu, soru-cevap, sahne heyecanı | `public-speaking` | `teach` (konu öğrenme) |
@@ -102,6 +105,12 @@ Rhino müşteri işi olduğunda işe şunlarla başla:
 - Kısa cevap modu: `caveman`. Sadece kullanıcı isterse.
 - Kod yazarken: `karpathy-guidelines`.
 - Yeni skill arama: `find-skills`. Bulduğunu **kurmadan önce oku ve sor**, `-y` asla kullanma.
+  - `npx skills` komutunu her zaman `DISABLE_TELEMETRY=1` ile çalıştır. Yoksa kullanım verisi gönderir.
+  - Arama kelimeleri skills.sh'a gider. Aramaya **müşteri ya da proje adı yazma**, işi genel kelimelerle tarif et.
+  - Kurulum sayısına tek başına güvenme. Deponun yıldız sayısına da bak. Çok kurulum ve çok az yıldız, şişirilmiş sayıya işaret eder.
+  - Kalıcı olarak takıma lazım olacak bir skill bulursan kullanıcının bilgisayarına kurmak yerine kit sorumlusuna öner.
+- Video senaryosu skill'leri (`short-form-video-script`, `scripting-and-storyboarding`) pakette olmayan kardeş skill'lere (`brand-profile`, `hook-writer`…) ve WoopSocial adlı yayın aracına atıf yapar. Bunları arama, kurma, önerme. Marka dili için Rhino'nun kendi araçlarını kullan. Yayın her zaman kullanıcıdadır.
+- `motion-design` dosya çıktısı (MP4, GIF, Lottie) istenince "Creator MCP" bağlamayı önerebilir. **Önerme.** Video dosyası `hyperframes`, Remotion ya da ffmpeg ile üretilir.
 - Kurulum gerektirmeyen başvuru kaynakları:
   - roadmap.sh (AI Engineer, Prompt Engineering, AI Agents yol haritaları)
   - github.com/x1xhlol/system-prompts-and-models-of-ai-tools (prompt örnekleri)

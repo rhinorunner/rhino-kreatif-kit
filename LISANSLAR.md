@@ -10,7 +10,10 @@ Bu kit üçüncü taraf skill'leri **kopyalayıp dağıtmıyor**. Her birini `sk
 | ui-ux-pro-max ve 6 tasarım skill'i | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | `design` skill'i logo üretmek için dış AI servisleri kullanabilir |
 | 53 pazarlama skill'i | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | |
 | find-skills | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT | Bulduğu skill'leri kurmadan önce sorulur |
-| canvas-design | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | Yazı tipleri kendi lisanslarıyla (OFL) gelir |
+| canvas-design, frontend-design | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | Yazı tipleri kendi lisanslarıyla (OFL) gelir |
+| web-design-guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | Kurallar pakette sabit, internetten çekilmez |
+| motion-design | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | MIT | Creator MCP'ye yönlendiren dosya kurulmaz |
+| short-form-video-script, scripting-and-storyboarding | [social-media-skills/skills](https://github.com/social-media-skills/skills) | MIT | Paketteki diğer skill'lere ve WoopSocial'a atıflar yok sayılır |
 | hyperframes ve 8 video skill'i | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | Telemetri kurulumda kapatılır |
 | watch | [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | MIT | Yerel motor varsayılan, bulut motorları onayla |
 | last30days | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | MIT | Çerez okuma ve API anahtarları onayla |

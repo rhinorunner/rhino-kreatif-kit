@@ -8,8 +8,8 @@ Claude'a video, görsel, sunum, web, kampanya ve araştırma işlerini yaptıran
 
 | Alan | Neler yapabilir | Araçlar |
 |---|---|---|
-| 🎬 **Video** | Ham çekimden kurgu, reels/shorts, otomatik Türkçe altyazı, animasyonlu video, referans video analizi | video-kurgu, Hyperframes (9 skill), Watch, ffmpeg, whisper.cpp, yt-dlp, Remotion, GSAP |
-| 🎨 **Tasarım** | Site ve arayüz tasarımı, banner, poster, logo ve kimlik, etkileşimli teknik çizim | UI UX Pro Max (7 skill), Canvas Design, Anatomy |
+| 🎬 **Video** | Reels/TikTok senaryosu, storyboard ve çekim listesi, ham çekimden kurgu, otomatik Türkçe altyazı, animasyonlu video, referans video analizi | short-form-video-script, scripting-and-storyboarding, video-kurgu, Hyperframes (9 skill), Motion Design, Watch, ffmpeg, whisper.cpp, yt-dlp, Remotion, GSAP |
+| 🎨 **Tasarım** | Site ve arayüz tasarımı, teslim öncesi arayüz denetimi, banner, poster, logo ve kimlik, etkileşimli teknik çizim | UI UX Pro Max (7 skill), Frontend Design, Web Design Guidelines, Canvas Design, Anatomy |
 | ✍️ **Metin ve pazarlama** | Kampanya, slogan, caption, reklam metni, e-posta, lansman, PR, fiyatlandırma, pazarlama psikolojisi | 53 pazarlama skill'i, Humanizer |
 | 🎤 **Sunum** | Sunumun hikâyesini kurmak, müşteriye ve yöneticiye sunuma hazırlık, prova, soru-cevap, sahne heyecanı | presentation-design, public-speaking, executive-communication, sunum-yayin |
 | 🔍 **Araştırma ve SEO** | Rakip analizi, son 30 günün gündemi, SEO ve AI arama denetimi, analitik, A/B test | Last30Days, seo-audit, ai-seo, competitor-profiling… |
@@ -17,7 +17,7 @@ Claude'a video, görsel, sunum, web, kampanya ve araştırma işlerini yaptıran
 | 🧠 **Çalışma** | Konu öğrenme, kısa cevap modu, kod kuralları, klasör düzeni | Teach, Caveman, Karpathy kuralları, File Organizer |
 | 🧭 **Yönlendirici** | Brief'i okur, doğru aracı seçer, kritik durumda sorar, teslimden önce kontrol eder | rhino-kreatif |
 
-Toplam **84 skill** ve **9 program**.
+Toplam **89 skill** ve **9 program**.
 
 ### İki parça: kit ve Rhino eklentileri
 
@@ -25,7 +25,7 @@ Araçlar iki ayrı yerden geliyor. İkisine de ihtiyacın var:
 
 | | **Rhino Kreatif Kit** (bu depo) | **Rhino eklentileri ve RhinoAI** (claude.ai) |
 |---|---|---|
-| İçinde | 84 genel skill, 9 program, yönlendirici | `video-kurgu`, `rhino-ofis` (teklif, Excel, metin yazımı, birikim), `marka-dili`, `sunum-yayin`, Remotion, Obsidian ve RhinoAI bağlantısı (marka kiti, görsel, tasarım ve video üretimi, arşiv, toplantılar) |
+| İçinde | 89 genel skill, 9 program, yönlendirici | `video-kurgu`, `rhino-ofis` (teklif, Excel, metin yazımı, birikim), `marka-dili`, `sunum-yayin`, Remotion, Obsidian ve RhinoAI bağlantısı (marka kiti, görsel, tasarım ve video üretimi, arşiv, toplantılar) |
 | Nerede durur | Senin bilgisayarında | Rhino'nun claude.ai hesabında. Bilgisayara kurulmaz. |
 | Nasıl gelir | Aşağıdaki kurulum adımlarıyla, bir kez | Rhino organizasyonuna üye olunca, yöneticinin açmasıyla |
 | Güncelleme | `git pull` ve `./kur.sh --skill` | Otomatik |
@@ -86,7 +86,7 @@ cd ~/rhino-kreatif-kit && ./kur.sh
 Betik şunları yapar:
 - Programları kurar.
 - Whisper'ın Türkçe modelini indirir (~1,6 GB).
-- 84 skill'i onaylı sürümleriyle kurar.
+- 89 skill'i onaylı sürümleriyle kurar.
 - Gizlilik ayarlarını yapar: Homebrew istatistiklerini ve HyperFrames bildirimlerini kapatır.
 - En sonunda her şeyi kontrol edip ✓ ya da ! ile listeler.
 
