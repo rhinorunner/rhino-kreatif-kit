@@ -4,6 +4,8 @@ Claude'a video, görsel, sunum, web, kampanya ve araştırma işlerini brief'le 
 
 **Kurulum ve kullanım:** [KURULUM.md](KURULUM.md)
 
+Rhino'nun kendi eklentileri (`video-kurgu`, `rhino-ofis`, `marka-dili`, `sunum-yayin`) ve RhinoAI bu depoda değil. Onlar Rhino'nun claude.ai organizasyonundan gelir. Kit onlarla birlikte çalışır, ikisini birden kurmak gerekir.
+
 ```bash
 git clone https://github.com/rhinorunner/rhino-kreatif-kit.git ~/rhino-kreatif-kit && cd ~/rhino-kreatif-kit && ./kur.sh
 ```

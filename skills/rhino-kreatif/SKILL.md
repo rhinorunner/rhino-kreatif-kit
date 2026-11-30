@@ -190,3 +190,17 @@ Rhino işi bittiyse `vaka_kaydet` (vaka kartı) ve `fikir_kaydet` (müşteriye g
 - Skill bulunamadı: Kit kurulumu eksik olabilir. Kullanıcıdan kit klasöründe `./kur.sh --skill` çalıştırmasını iste.
 - Program bulunamadı: Claude'un kabuğu Homebrew PATH'ini yüklemeyebilir. Önce `/opt/homebrew/bin/<araç>` yolunu dene, yine yoksa `./kur.sh` öner.
 - RhinoAI araçları görünmüyor: Rhino connector'ı bu oturumda bağlı değil. Genel skill'lerle devam et, Rhino'ya özgü adımları atla, bunu kullanıcıya söyle.
+- Rhino eklentisi yok (`video-kurgu`, `rhino-ofis`, `marka-dili`, `sunum-yayin`, Remotion skill'leri): Bunlar kitte değil, Rhino'nun claude.ai organizasyonundan gelir. Kullanıcıya eksik eklentinin adını söyle ve yöneticiden istemesini öner. İşi aşağıdaki yedeklerle sürdür, yedeğin eksik kaldığı yeri açıkça belirt:
+
+  | Eksik eklenti | Yedek | Yedekle yapılamayan |
+  |---|---|---|
+  | `video-kurgu` | ffmpeg-full + whisper.cpp doğrudan, kare incelemesi için `watch` | Onaylı kağıt kurgu akışı, EDL çıktısı |
+  | `rhino-ofis` › `teklif` | `anthropic-skills:docx` | Antetli Rhino şablonu. Teklifi antetsiz taslak olarak ver |
+  | `rhino-ofis` › `excel-tablo` | `anthropic-skills:xlsx` | Rhino tablo düzeni |
+  | `rhino-ofis` › `metin-yazimi` | `copywriting`, `social`, `humanizer` | Marka kitinden ve markanın gerçek metinlerinden örnek alma |
+  | `rhino-ofis` › `birikim` | Yok | Geçmiş işleri tarama, fikir özgünlüğü, vaka kartı |
+  | `marka-dili` | `copywriting` + kullanıcının verdiği örnek gönderiler | Marka kitine dil önerisi kaydetme |
+  | `sunum-yayin` | `presentation-design` + `slides` ile dosya olarak teslim | sunum.rhinorunner.net'te yayın. **Başka yerde yayınlama** |
+  | Remotion skill'leri | `hyperframes` | Remotion'a özgü kurallar |
+
+  Bir yedek, müşteriye giden bir işte Rhino standardının altında kalıyorsa teslimden önce bunu kullanıcıya söyle.

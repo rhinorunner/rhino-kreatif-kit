@@ -17,14 +17,27 @@ Claude'a video, görsel, sunum, web, kampanya ve araştırma işlerini yaptıran
 | 🧠 **Çalışma** | Konu öğrenme, kısa cevap modu, kod kuralları, klasör düzeni | Teach, Caveman, Karpathy kuralları, File Organizer |
 | 🧭 **Yönlendirici** | Brief'i okur, doğru aracı seçer, kritik durumda sorar, teslimden önce kontrol eder | rhino-kreatif |
 
-Toplam **84 skill** ve **9 program**. Rhino'nun kendi skill'leri (metin-yazimi, marka-dili, sunum-yayin, video-kurgu, teklif, excel-tablo) ve RhinoAI zaten şirket hesabından geliyor. Kit onlarla birlikte çalışır ve müşteri işinde **önce onları kullanır**.
+Toplam **84 skill** ve **9 program**.
+
+### İki parça: kit ve Rhino eklentileri
+
+Araçlar iki ayrı yerden geliyor. İkisine de ihtiyacın var:
+
+| | **Rhino Kreatif Kit** (bu depo) | **Rhino eklentileri ve RhinoAI** (claude.ai) |
+|---|---|---|
+| İçinde | 84 genel skill, 9 program, yönlendirici | `video-kurgu`, `rhino-ofis` (teklif, Excel, metin yazımı, birikim), `marka-dili`, `sunum-yayin`, Remotion, Obsidian ve RhinoAI bağlantısı (marka kiti, görsel, tasarım ve video üretimi, arşiv, toplantılar) |
+| Nerede durur | Senin bilgisayarında | Rhino'nun claude.ai hesabında. Bilgisayara kurulmaz. |
+| Nasıl gelir | Aşağıdaki kurulum adımlarıyla, bir kez | Rhino organizasyonuna üye olunca, yöneticinin açmasıyla |
+| Güncelleme | `git pull` ve `./kur.sh --skill` | Otomatik |
+
+Rhino'nun araçları müşteri verisine ve kredili servislere dokunduğu için herkese açık bu depoda değil, giriş gerektiren claude.ai hesabında duruyor. Kit onlarla birlikte çalışır ve müşteri işinde **önce onları kullanır**.
 
 ---
 
 ## Gereksinimler
 
 - Mac (Apple Silicon önerilir)
-- Claude masaüstü uygulaması, Rhino hesabıyla giriş yapılmış
+- Claude masaüstü uygulaması, **Rhino organizasyonundaki** hesabınla giriş yapılmış. Kişisel bir hesapla Rhino eklentileri gelmez.
 - Yaklaşık **5 GB** boş alan
 - Bir kerelik **Mac şifresi**. Sadece Homebrew kurulurken gerekiyor.
 
@@ -82,6 +95,20 @@ Aynı adlı bir skill'in zaten varsa silinmez, `~/.claude/skills-yedek/` klasör
 ### 4. Claude'da yeni bir oturum aç
 
 Skill'ler oturum açılırken yüklenir. Kurulumdan sonra **yeni bir oturum** aç.
+
+### 5. Rhino eklentilerini kontrol et
+
+Yeni oturumda Claude'a şunu yaz:
+
+> Rhino eklentilerim ve RhinoAI bağlantım açık mı? video-kurgu, rhino-ofis, marka-dili, sunum-yayin ve RhinoAI araçlarını görüyor musun?
+
+Claude hangilerinin geldiğini, hangilerinin eksik olduğunu söyler.
+
+- **Hepsi varsa:** Kurulum tamam.
+- **Eksik varsa:** Eksik olanların adını **yöneticiye** ilet. Yönetici bunları claude.ai'de organizasyon ayarlarından sana açar. Sonra yeni bir oturum aç.
+- **RhinoAI görünmüyorsa:** Claude ayarlarındaki bağlantılar bölümünde Rhino bağlantısının açık ve bağlı olduğunu kontrol et.
+
+Eksik bir eklenti işi durdurmaz. Claude o işi kitteki genel skill'lerle yapar ve sana neyin eksik olduğunu söyler. Ama Rhino'ya özgü işler (antetli teklif, marka kiti, sunum yayını, kredili üretim) eklenti olmadan yapılamaz.
 
 ---
 
@@ -164,6 +191,7 @@ Skill'ler hiçbir zaman kendiliğinden güncellenmez. Her yeni sürüm önce bir
 | Terminal panelinde şifre ya da anahtar yapıştırılamıyor | Mac'in kendi Terminal uygulamasını kullan |
 | HyperFrames bildirim izni istiyor | Reddet. Kapatmak için: `node ~/.claude/skills/hyperframes/scripts/plugin-cli.mjs telemetry disable` |
 | RhinoAI araçları çalışmıyor | Claude ayarlarında Rhino connector'ının bağlı olduğunu kontrol et |
+| `video-kurgu`, `rhino-ofis`, `marka-dili` ya da `sunum-yayin` yok | Bunlar kitte değil, claude.ai'den gelir. Rhino organizasyonundaki hesapla giriş yaptığını kontrol et, eksik olanı yöneticiden iste, sonra yeni oturum aç |
 
 ---
 
