@@ -28,7 +28,7 @@ Araçlar iki ayrı yerden geliyor. İkisine de ihtiyacın var:
 | İçinde | 89 genel skill, 9 program, yönlendirici | `video-kurgu`, `rhino-ofis` (teklif, Excel, metin yazımı, birikim), `marka-dili`, `sunum-yayin`, Remotion, Obsidian ve RhinoAI bağlantısı (marka kiti, görsel, tasarım ve video üretimi, arşiv, toplantılar) |
 | Nerede durur | Senin bilgisayarında | Rhino'nun claude.ai hesabında. Bilgisayara kurulmaz. |
 | Nasıl gelir | Aşağıdaki kurulum adımlarıyla, bir kez | Rhino organizasyonuna üye olunca, yöneticinin açmasıyla |
-| Güncelleme | `git pull` ve `./kur.sh --skill` | Otomatik |
+| Güncelleme | Tek komut, bkz. [Güncel tutma](#güncel-tutma) | Otomatik |
 
 Rhino'nun araçları müşteri verisine ve kredili servislere dokunduğu için herkese açık bu depoda değil, giriş gerektiren claude.ai hesabında duruyor. Kit onlarla birlikte çalışır ve müşteri işinde **önce onları kullanır**.
 
@@ -167,11 +167,16 @@ Teknik seçimleri, yani hangi araç, hangi format ve hangi ayar, Claude kendisi 
 
 ## Güncel tutma
 
-**Ekip üyeleri:** Kit sorumlusu "yeni sürüm var" dediğinde şunu çalıştır. Zip ile kurduysan zip'i yeniden indir ve sadece `./kur.sh` çalıştır:
+**Ekip üyeleri:** Kit sorumlusu "yeni sürüm var" dediğinde Terminal'e şunu yapıştır:
 
 ```bash
-cd ~/rhino-kreatif-kit && git pull && ./kur.sh
+cd ~/rhino-kreatif-kit && git pull && ./kur.sh --skill
 ```
+
+- Bu komut sadece skill'leri ve yönlendiriciyi günceller. Bir dakika sürer, çoğu güncelleme için yeterlidir.
+- Duyuruda **"program da değişti"** yazıyorsa `--skill` olmadan çalıştır: `cd ~/rhino-kreatif-kit && git pull && ./kur.sh`
+- Zip ile kurduysan zip'i yeniden indir, eski klasörün yerine koy ve sadece `./kur.sh --skill` çalıştır.
+- Bitince Claude'da **yeni bir oturum** aç. Yeni skill'ler ancak o zaman yüklenir.
 
 Programları da ayda bir güncelle. `brew upgrade` yerine bunu kullan, çünkü `brew upgrade` ffmpeg bağlantısını koparabiliyor. `kur.sh` hem günceller hem bağlantıyı düzeltir:
 
